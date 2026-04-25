@@ -1,5 +1,6 @@
 # awesome-istio
 ## links / videos for service mesh istio
+- [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes dashboard with native Istio service mesh integration, traffic visualization, and real-time observability across edge and cloud. CNCF Sandbox project.
 
 ### Comparisions 
 https://abhishek-tiwari.com/a-sidecar-for-your-service-mesh/
